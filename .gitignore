@@ -1,0 +1,15 @@
+# PowerBuilder temp files
+*.pbc
+*.pbr
+*.pbd
+*.exe
+*.bak
+*.tmp
+
+# User specific settings
+*.usr.opt
+*.apl.opt
+
+# PowerBuilder target specific (sometimes auto-generated)
+debug/
+release/
